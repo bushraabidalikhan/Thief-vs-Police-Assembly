@@ -20,5 +20,7 @@ Inspired by the classic Chor-Police game we played as kids, and the Irvine32 con
 ## Tech Stack
 x86 Assembly, MASM, Irvine32, Visual Studio
 
-## Screenshots
-(add screenshots here)
+![Start](start.png)
+![Gameplay](gameplay.png)
+![Catch](catch.png)
+![Game Over](gameover.png)
